@@ -16,8 +16,15 @@ const experiences = [
       "Built a modern web application with responsive UI, optimized routing features, and seamless user interaction for enhanced performance.",
   },
   {
-    role: "Web Developer",
+    role: "Full-stack",
     company: "CuraMind",
+    duration: "2026",
+    description:
+      "Crafted intuitive, user-focused interfaces with modern frontend technologies, interactive animations, and responsive layouts, transforming complex ideas into seamless digital experiences.",
+  },
+  {
+    role: "Full-stack",
+    company: "Sentinal-AI",
     duration: "2026",
     description:
       "Developed a scalable web application with clean UI components, smooth animations, and structured backend connectivity.",

@@ -2,6 +2,7 @@ import React, { useMemo } from "react";
 import photo4 from "../assets/photo4.png";
 import cura from "../assets/cura.png";
 import FMS1 from "../assets/FMS1.png";
+import AI from"../assets/AI.png"
 
 export default function Projects() {
   const projects = useMemo(
@@ -30,6 +31,15 @@ export default function Projects() {
           "A comprehensive system to manage faculty information, schedules, and performance, simplifying administration for educational institutions.",
         tech: ["Qt", "C++"],
       },
+      {
+        title: "Sentinal-AI",
+        link: "https://github.com/Basantakhanal/Sentinal-AI",
+        image: AI,
+        description:
+          "Sentinel AI, a secure LLM proxy for sensitive data detection, redaction, and privacy protection.",
+        tech: ["Python (Flask)", "React"],
+      },
+      
       
     ],
     []
