@@ -12,3 +12,4 @@ export const sendContactMail = async (req, res) => {
     res.status(500).json({ success: false });
   }
 };
+ //https://www.mycvcreator.com/app/resume.html?resumeid=1716905&tempid=40&color=default&font=nunito&fontsize=medium&hash=vdvnnvwf3293r92jveiunh83fuqbdqdq
