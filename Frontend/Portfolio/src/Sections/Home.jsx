@@ -8,7 +8,7 @@ const socials = [
   {
     icon: FaXTwitter,
     label: "X",
-    href: "https://x.com/home",
+    href: "https://x.com/Basanta95325",
   },
   {
     icon: FaGithub,
@@ -32,8 +32,7 @@ export default function Home() {
   const [subIndex, setSubIndex] = useState(0);
   const [deleting, setDeleting] = useState(false);
 
-  // Typing Animation
-  useEffect(() => {
+    useEffect(() => {
     const current = roles[index];
 
     const timeout = setTimeout(() => {
